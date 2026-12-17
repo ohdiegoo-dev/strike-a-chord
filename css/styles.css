@@ -1,0 +1,325 @@
+
+/*
+Author: Diego Vargas
+Course: CIS 148
+Chapter 11 - Lab 1
+Date: December 17, 2026
+File Name: styles.css
+*/
+
+/* CSS Reset */
+body, header, nav, main, footer, h1, div, p, img, ul,
+section, aside, figure, figcaption {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* Style rule for images */
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Style rule for box sizing applies to all elements */
+* {
+    box-sizing: border-box;
+}
+
+/* Style rule for body */
+body {
+    background-color: #e3eaf8;
+}
+
+/* Mobile Viewport: Style rules for header content */
+header {
+    text-align: center;
+    color: #373684;
+}
+
+header h1 {
+    font-style: italic;
+    font-size: 1.5em;
+    padding: 4%;
+    margin-right: 15%;
+}
+
+/* Mobile Viewport: Style rules for navigation area */
+nav {
+    background-color: #373684;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* Mobile navigation links */
+.mobile-nav a {
+    color: #fff;
+    text-align: center;
+    font-size: 2em;
+    text-decoration: none;
+    padding: 3%;
+    display: block;
+}
+
+/* Hamburger menu icon */
+.mobile-nav a.menu-icon {
+    display: block;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.menu-icon div {
+    height: 50px;
+    width: 50px;
+    background-color: #373684;
+}
+
+/* Hide tablet-desktop navigation and mobile menu links */
+.tab-desk, #menu-links {
+    display: none;
+}
+
+/* Style rule for main content */
+main {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+/* Mobile viewport: instructor introduction */
+aside {
+    text-align: center;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #373684;
+    text-shadow: 3px 3px 10px #8280cb;
+}
+
+/* Mobile viewport: instructor images */
+figure {
+    position: relative;
+    max-width: 275px;
+    margin: 2% auto;
+    border: 8px solid #373684;
+}
+
+/* Mobile viewport: instructor captions */
+figcaption {
+    position: absolute;
+    bottom: 0;
+    background: rgba(55, 54, 132, 0.7);
+    color: #fff;
+    width: 100%;
+    padding: 5% 0;
+    text-align: center;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+/* Style rules for contact and rental headings */
+#contact, #rental h2 {
+    text-align: center;
+}
+
+/* Responsive Google Map */
+.map {
+    border: 0;
+    width: 95%;
+    height: 450px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Style rules for table */
+table {
+    border: 1px solid #373684;
+    border-collapse: collapse;
+    margin: 0 auto;
+    width: 100%;
+}
+
+caption {
+    font-size: 1.5em;
+    font-weight: bold;
+    padding: 1%;
+}
+
+th, td {
+    border: 1px solid #373684;
+    padding: 2%;
+}
+
+th {
+    background-color: #373684;
+    color: #fff;
+    font-size: 1.15em;
+}
+
+tr:nth-child(odd) {
+    background-color: #b7b7e1;
+}
+
+/* Style rules for form elements */
+#form h2 {
+    text-align: center;
+    margin: 2% 0;
+}
+
+fieldset, input {
+    margin-bottom: 2%;
+}
+
+fieldset legend {
+    font-weight: bold;
+    font-size: 1.25em;
+}
+
+label {
+    display: block;
+    padding-top: 3%;
+}
+
+form #submit {
+    margin: 0 auto;
+    display: block;
+    padding: 3%;
+    background-color: #b7b7e1;
+    font-size: 1em;
+}
+
+/* Style rules for footer content */
+footer {
+    text-align: center;
+    font-size: 0.85em;
+    background-color: #1d396d;
+    color: #e3eaf8;
+    padding: 1% 0;
+}
+
+footer a {
+    color: #e3eaf8;
+    text-decoration: none;
+}
+
+/* Chapter 11: Style rule for social media images */
+.social img {
+    display: inline-block;
+    padding: 4%;
+    width: 40px;
+    height: 40px;
+    box-sizing: content-box;
+    object-fit: contain;
+}
+
+/* Chapter 11: Contain floated footer elements */
+footer::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* Tablet viewport */
+@media screen and (min-width: 630px) {
+
+    /* Tablet Viewport: Show tablet-desktop content */
+    .tab-desk {
+        display: block;
+    }
+
+    /* Tablet Viewport: Hide mobile content */
+    .mobile, .mobile-nav {
+        display: none;
+    }
+
+    /* Tablet Viewport: Style rule for header content */
+    header h1 {
+        margin: 0;
+        padding: 0;
+        font-size: 2em;
+    }
+
+    /* Tablet Viewport: Style rules for navigation area */
+    nav ul {
+        list-style-type: none;
+    }
+
+    nav li {
+        display: inline-block;
+        font-size: 1.5em;
+        padding: 0 10px;
+    }
+
+    nav li a {
+        display: block;
+        color: #fff;
+        padding: 0.5em 1em;
+        text-decoration: none;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    aside {
+        grid-column: 1 / span 2;
+    }
+
+    /* Tablet Viewport: Style rule for form element */
+    form {
+        width: 70%;
+        margin: 0 auto;
+    }
+
+    /* Tablet Viewport: Style rules for footer area */
+    .copyright {
+        float: left;
+        width: 65%;
+    }
+
+    .social {
+        float: right;
+        width: 25%;
+    }
+}
+
+/* Desktop viewport */
+@media screen and (min-width: 1015px) {
+
+    /* Desktop Viewport: Interactive navigation */
+    nav li a:hover {
+        transform: scale(1.2);
+    }
+
+    .grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    figcaption {
+        font-size: 1em;
+    }
+
+    aside {
+        grid-column: 1 / span 4;
+    }
+
+    /* Desktop Viewport: Style rules for table */
+    table {
+        width: 70%;
+    }
+
+    /* Desktop Viewport: Style rules for form elements */
+    .form-grid {
+        display: grid;
+        grid-template-columns: auto auto;
+        gap: 20px;
+    }
+
+    .btn {
+        grid-column: 1 / span 2;
+    }
+}
